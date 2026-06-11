@@ -1,0 +1,82 @@
+.container {
+    padding: 2rem;
+    background: #f9fafb;
+    min-height: 100vh;
+}
+
+.title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.tableWrapper {
+    overflow-x: auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+    background: white;
+    padding: 1rem;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+.table th {
+    background: #2563eb;
+    color: white;
+    text-align: left;
+    padding: 12px;
+    font-weight: 600;
+}
+
+.table td {
+    padding: 12px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.table tr:hover {
+    background: #f3f4f6;
+    transition: 0.2s;
+}
+
+.roomNumber {
+    font-weight: 600;
+    color: #111827;
+}
+
+.roomType {
+    font-size: 0.85rem;
+    color: #6b7280;
+}
+
+.customer {
+    font-weight: 500;
+    color: #374151;
+}
+
+.status {
+    padding: 4px 10px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.staying {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.checkedOut {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.other {
+    background: #e0e7ff;
+    color: #3730a3;
+}

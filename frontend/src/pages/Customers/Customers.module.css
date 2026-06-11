@@ -1,0 +1,36 @@
+.container {
+    margin-left: 260px;
+    padding: 20px;
+}
+
+.header {
+    font-size: 22px;
+    margin-bottom: 16px;
+    font-weight: bold;
+
+    text-align: center;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card-bg);
+    box-shadow: var(--shadow);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+}
+
+.table th,
+.table td {
+    padding: 12px 16px;
+    text-align: left;
+}
+
+.table th {
+    background: var(--primary-color);
+    color: #fff;
+}
+
+.table tr:nth-child(even) {
+    background: #f3f4f6;
+}
